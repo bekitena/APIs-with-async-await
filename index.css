@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+}
+.master-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4d004d;
+
+}
+.press{
+    position: absolute;
+    
+    top: 20px;
+    font-family: "Rubik Gemstones";
+    font-size: 36px;
+
+    color: rgba(236, 110, 236, 0.947);
+ }
+ .asyncawait{
+    position: absolute;
+    left: 54%;
+    top: 11%;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: underline;
+    font-family: "Rubik Gemstones";
+ }
+ .container{
+    width: 210px;
+    height: 65px;
+    background-color: black;
+    color: black;
+    border: 4px solid magenta;
+    color: rgba(236, 110, 236, 0.947);
+    font-size: 44px;
+    font-family: "Rubik Gemstones";
+    font-weight: lighter;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px 20px;
+    animation:
+     glowpulse 2.5s ease-in-out infinite alternate,
+     borderpulse 4s ease-in-out infinite ;
+    transition: box-shadow 0.5s ease, transform 0.3s ease, text-shadow 4.5s ease;
+ } 
+ .btn-timmy{
+    background: none;
+    border: 1.3px solid black;
+    border-radius: 50px 20px;
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+    bottom: 50px;
+ }
+  .container:hover{
+      text-shadow: 
+    0 0 7px magenta,
+    0 0 8px magenta;
+    box-shadow: 
+        0 0 10px rgba(236, 110, 236, 0.5),
+        0 0 10px rgba(236, 110, 236, 0.4),
+        0 0 10px rgba(236, 110, 236, 0.3);
+     transform: scale(1.02);
+  }
+
+ @keyframes borderpulse{
+    0%{
+        border-color: rgba(236, 110, 236, 0.947);
+    }
+    50%{
+        border-color: rgba(236, 110, 236, 0.947);
+    }
+    100%{
+        border-color: rgba(236, 110, 236, 0.947);
+    }
+
+  }
+
+  .card-container{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;   
+
+   
+  }
+ 
+  .card{
+   height: 145px;
+    width: 110px;
+    background-color: #800080;
+    font-family: 'orbitron', sans-serif;
+    color: #fff;
+    text-align: center;
+    border: 1.5px solid black;
+    border-radius: 15px;
+    transition: box-shadow 0.5s ease, transform 0.3s ease;
+  }
+  .card:hover{
+    box-shadow: 
+        0 0 10px rgba(236, 110, 236, 0.5),
+        0 0 10px rgba(236, 110, 236, 0.4),
+        0 0 10px rgba(236, 110, 236, 0.3);
+     transform: scale(2);
+  }
